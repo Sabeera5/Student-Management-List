@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="student.css">
+</head>
+<body>
+    <div class="container">
+        <h1> Sabira Kindergarten Student Management System</h1>
+        <div class="box">
+            <h2>Add A New Student</h2>
+            <input type="text" id="name" placeholder="Student Name">
+            <input type="number" id="age" placeholder="Age">
+            <input type="text" id="grade" placeholder="Grade">
+            <button id="addBtn" onclick="addStudent()">Add Student</button>
+            <button id="updateBtn" onclick="updateStudent()" style="display: none;">Update Student</button>
+        </div>
+        <div class="list">
+            <h2 class="q">Students List</h2>
+            <ul id="studentList">
+                <li>No students added yet!</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="s1.js"></script>
+</body>
+</html>
